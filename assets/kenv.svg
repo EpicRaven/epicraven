@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200" role="img" aria-label="kenv: Disposable Kaggle kernels from your terminal">
+<title>kenv: Disposable Kaggle kernels from your terminal</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151A26"/><stop offset="1" stop-color="#0F131C"/></linearGradient>
+  <linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#22D3EE"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+  <clipPath id="clip"><rect width="420" height="200" rx="14"/></clipPath>
+</defs>
+<style>
+  .t { font: 700 20px -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; fill: #F3F4F6 }
+  .s { font: 600 12.5px -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; fill: #22D3EE }
+  .body { font: 400 12.5px -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; fill: #AEB6C4 }
+  .chip { font: 600 11px ui-monospace, "SF Mono", Menlo, Consolas, monospace; fill: #E5E7EB }
+  .st { font: 500 11px -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; fill: #8B93A1 }
+  .dot { animation: pulse 2.4s ease-in-out infinite; transform-origin: center; transform-box: fill-box }
+  .bar { animation: sweep 4.5s ease-in-out infinite }
+  .in { animation: fade .8s ease-out both }
+  @keyframes pulse { 0%,100% { opacity: .45; transform: scale(.8) } 50% { opacity: 1; transform: scale(1.15) } }
+  @keyframes sweep { 0% { transform: translateX(-420px) } 100% { transform: translateX(420px) } }
+  @keyframes fade { from { opacity: 0; transform: translateY(4px) } to { opacity: 1; transform: none } }
+  @media (prefers-reduced-motion: reduce) { .dot, .bar, .in { animation: none } }
+</style>
+<g clip-path="url(#clip)">
+  <rect width="420" height="200" fill="url(#bg)"/>
+  <rect width="420" height="3" fill="#22D3EE" fill-opacity=".35"/>
+  <rect class="bar" width="420" height="3" fill="url(#sweep)"/>
+  <circle cx="386" cy="34" r="70" fill="#22D3EE" fill-opacity=".06"/>
+</g>
+<rect x=".5" y=".5" width="419" height="199" rx="13.5" fill="none" stroke="#2A3142"/>
+<g class="in">
+  <text x="24" y="40" class="t">kenv</text>
+  <text x="24" y="61" class="s">Disposable Kaggle kernels from your terminal</text>
+  <text x="24" y="86" class="body">Run local notebooks on Kaggle&#x27;s free CPU and GPU,</text><text x="24" y="105" class="body">version experiments, scan for secrets, and serve a</text><text x="24" y="124" class="body">LiteLLM gateway (OpenAI-compatible) from a kernel.</text>
+  <g transform="translate(24,156)"><rect width="61" height="22" rx="11" fill="#22D3EE" fill-opacity=".14" stroke="#22D3EE" stroke-opacity=".35"/><text x="31" y="15" text-anchor="middle" class="chip">Python</text></g><g transform="translate(91.2,156)"><rect width="90" height="22" rx="11" fill="#22D3EE" fill-opacity=".14" stroke="#22D3EE" stroke-opacity=".35"/><text x="45" y="15" text-anchor="middle" class="chip">Kaggle API</text></g><g transform="translate(187.2,156)"><rect width="68" height="22" rx="11" fill="#22D3EE" fill-opacity=".14" stroke="#22D3EE" stroke-opacity=".35"/><text x="34" y="15" text-anchor="middle" class="chip">LiteLLM</text></g><g transform="translate(261.6,156)"><rect width="68" height="22" rx="11" fill="#22D3EE" fill-opacity=".14" stroke="#22D3EE" stroke-opacity=".35"/><text x="34" y="15" text-anchor="middle" class="chip">Jupyter</text></g>
+  <circle class="dot" cx="300" cy="36" r="4" fill="#22D3EE"/>
+  <text x="310" y="40" class="st">public</text>
+  <text x="396" y="58" text-anchor="end" class="st">v1.8</text>
+</g>
+</svg>
